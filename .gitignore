@@ -1,0 +1,11 @@
+# Ce dépôt est public : jamais de clé, de mot de passe ni de programme ESP32 non vérifié
+*.jks
+*.keystore
+*.kdbx
+*mot_de_passe*
+*password*
+secrets.*
+.env
+cle/
+Sauvegarde*/
+*.bin
