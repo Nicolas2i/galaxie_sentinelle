@@ -2,19 +2,20 @@
 
 Application Android qui regroupe les appareils Sentinelle du réseau de la maison.
 
-Aucune version n'est encore publiée ici. La première sera la 1.2.0.
+- État des bornes de recharge suivies par une Sentinelle, avec widgets
+- Alertes reçues directement de ntfy, avec un son réglable par type d'alerte
+- Consommation et routeur solaire
 
-## Fichiers prévus
+## Installer
 
-- `Sentinelle-Guard_Vx.y.z.apk` : l'application
+Télécharger [Sentinelle-Guard_V1.2.0.apk](Sentinelle-Guard_V1.2.0.apk) sur le téléphone (Android 8 ou plus récent), l'ouvrir et accepter l'installation.
+Les versions suivantes s'installent depuis l'application : Réglages, Mise à jour.
+
+## Fichiers
+
+- `Sentinelle-Guard_V1.2.0.apk` : l'application
 - `version.json` : lu par l'application pour savoir si une version plus récente existe
 
-```json
-{
-  "versionCode": 0,
-  "versionName": "x.y.z",
-  "apk": "Sentinelle-Guard_Vx.y.z.apk",
-  "sha256": "empreinte du fichier apk",
-  "nouveautes": ["Première nouveauté", "Deuxième nouveauté"]
-}
-```
+## Versions
+
+- **1.2.0** (30/12/2026) : page des bornes, alertes ntfy intégrées, sons réglables, deux nouveaux widgets, mise à jour depuis l'application

@@ -1,0 +1,11 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "apk": "Sentinelle-Guard_V1.2.0.apk",
+  "sha256": "de76aca482cab52345a79ce9c1d4f32ec9eaa923de747f7de24163953c933c2e",
+  "nouveautes": [
+    "Page des bornes et deux nouveaux widgets",
+    "Alertes ntfy reçues directement, avec un son par alerte",
+    "Mise à jour depuis l'application"
+  ]
+}
