@@ -4,7 +4,7 @@ Les projets Sentinelle : surveillance des bornes de recharge, de la consommation
 
 | Dossier | Contenu | État |
 |---|---|---|
-| [sentinelle-guard](sentinelle-guard) | Application Android : appareils de la maison, bornes et alertes | 1.3.0 |
+| [sentinelle-guard](sentinelle-guard) | Application Android : appareils de la maison, bornes et alertes | 1.4.0 |
 | [sentinelle-bornes](sentinelle-bornes) | Application Android : bornes seulement | 1.0.0 |
 
 D'autres projets Sentinelle pourront être ajoutés, chacun dans son dossier.

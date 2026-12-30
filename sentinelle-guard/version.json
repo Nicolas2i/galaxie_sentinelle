@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.0",
-  "apk": "Sentinelle-Guard_V1.3.0.apk",
-  "sha256": "f85b5ffb98c0c8982730e91e8b84d6e10b5fc4553db7ed4ccc2c09b3a4a3edab",
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apk": "Sentinelle-Guard_V1.4.0.apk",
+  "sha256": "efbac97ac27aa88947f3c42eb2c21846f0126c87ffc286d6dda36c752e01fa94",
   "nouveautes": [
-    "Réglages : « Rechercher sur le réseau » trouve les Sentinelle toute seule",
-    "Une adresse qui a changé est corrigée par la recherche"
+    "Réglages : page « Mises à jour des Sentinelle », pour installer les nouveaux programmes depuis le téléphone",
+    "Demande une clé GitHub en lecture seule, gardée chiffrée sur le téléphone"
   ]
 }
