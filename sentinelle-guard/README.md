@@ -5,11 +5,13 @@ Application Android qui regroupe les appareils Sentinelle du réseau de la maiso
 - État des bornes de recharge suivies par une Sentinelle, avec widgets
 - Alertes reçues directement de ntfy, avec un son réglable par type d'alerte
 - Consommation et routeur solaire
+- Recherche automatique des appareils sur le réseau
+- Mise à jour des appareils depuis le téléphone (demande une clé GitHub personnelle, en lecture seule)
 
 ## Installer
 
 Télécharger [Sentinelle-Guard_V1.4.1.apk](Sentinelle-Guard_V1.4.1.apk) sur le téléphone (Android 8 ou plus récent), l'ouvrir et accepter l'installation.
-Les versions suivantes s'installent depuis l'application : Réglages, Mise à jour.
+Les versions suivantes s'installent depuis l'application : Réglages, « Mise à jour de l'appli ».
 
 ## Fichiers
 
