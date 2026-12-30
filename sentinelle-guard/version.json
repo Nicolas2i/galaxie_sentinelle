@@ -1,9 +1,10 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "apk": "Sentinelle-Guard_V1.2.1.apk",
-  "sha256": "04f71138f19cc3c66e1faa454a370c341b2a17128517d50e299bf8e7114676d3",
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "apk": "Sentinelle-Guard_V1.3.0.apk",
+  "sha256": "f85b5ffb98c0c8982730e91e8b84d6e10b5fc4553db7ed4ccc2c09b3a4a3edab",
   "nouveautes": [
-    "Plage horaire et alerte de chaque borne respectées, comme réglées dans la Sentinelle"
+    "Réglages : « Rechercher sur le réseau » trouve les Sentinelle toute seule",
+    "Une adresse qui a changé est corrigée par la recherche"
   ]
 }
