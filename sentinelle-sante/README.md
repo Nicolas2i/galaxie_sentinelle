@@ -2,7 +2,8 @@
 
 Application Android pour suivre sa tension avec un tensiomètre Omron X2 Connect (HEM-7188T1-LEO), sans compte.
 
-- Mesures reçues en Bluetooth et gardées sur le téléphone seulement
+- Mesures reçues en Bluetooth et gardées sur le téléphone, sans cloud
+- Copie sur un PC Windows par le Wi-Fi de la maison, si on l'active
 - Séries matin, midi et soir sur plusieurs jours, avec rappels
 - Une page par série, à imprimer ou à partager en PDF
 - Plusieurs personnes, choix du bras, notes, saisie à la main, export CSV
@@ -11,17 +12,29 @@ L'application ne donne ni diagnostic ni avis médical. Elle n'est ni faite ni ap
 
 ## Installer
 
-Télécharger [Sentinelle-Sante_V1.4.1.apk](Sentinelle-Sante_V1.4.1.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
+Télécharger [Sentinelle-Sante_V1.5.1.apk](Sentinelle-Sante_V1.5.1.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
 Les versions suivantes s'installent depuis l'application : Réglages, Application.
 
-L'accès à Internet sert seulement à lire les mises à jour dans ce dossier. Les mesures ne sont jamais envoyées.
+L'accès à Internet sert seulement à lire les mises à jour dans ce dossier. Les mesures ne sont jamais envoyées sur Internet.
+
+## Sur le PC (facultatif)
+
+[Sentinelle-Sante_PC_V1.1.1.exe](Sentinelle-Sante_PC_V1.1.1.exe) affiche les relevés et les séries en grand, les imprime et les exporte en PDF ou CSV. Windows 10 ou 11 avec Microsoft Edge, rien à installer. Le programme n'est pas signé : Windows peut afficher un avertissement au premier lancement.
+
+1. Sur le téléphone : Réglages, Ordinateur, « Activer la synchronisation ». Un code s'affiche.
+2. Sur le PC : page Téléphone, taper ce code.
+3. Les mesures se copient du téléphone vers le PC quand les deux applications sont ouvertes sur le même Wi-Fi. Un VPN actif sur le téléphone peut l'empêcher.
+
+La copie est chiffrée et rien n'est donné sans le code. Sur le PC, les mesures sont dans la session Windows, non chiffrées.
 
 ## Fichiers
 
-- `Sentinelle-Sante_V1.4.1.apk` : l'application
+- `Sentinelle-Sante_V1.5.1.apk` : l'application
+- `Sentinelle-Sante_PC_V1.1.1.exe` : le programme pour PC
 - `version.json` : lu par l'application pour savoir si une version plus récente existe
 - `LICENCE_hass-omron.txt` : licence du projet libre [hass-omron](https://github.com/eigger/hass-omron), dont vient le protocole de lecture
 
 ## Versions
 
+- **1.5.1** et **PC 1.1.1** (31/12/2026) : programme pour PC, synchronisation par le Wi-Fi, réglages accessibles dès l'ouverture
 - **1.4.1** (31/12/2026) : première version publiée
