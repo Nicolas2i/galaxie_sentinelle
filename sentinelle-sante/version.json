@@ -1,11 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.6.1",
-  "apk": "Sentinelle-Sante_V1.6.1.apk",
-  "sha256": "d352990dc97bc48c843056536b3a57fe31eca4990ae7c9bc9710914b560c326d",
+  "versionCode": 14,
+  "versionName": "1.7.0",
+  "apk": "Sentinelle-Sante_V1.7.0.apk",
+  "sha256": "a912f984d9fa0aedf5bc3e1752a66dc23e0ed58da9864b5e148d73a09f5f3061",
   "nouveautes": [
-    "Plus de cadre de couleur autour de la feuille imprimée",
-    "Son en plus de la vibration au départ de chaque mesure",
-    "Nouvelle feuille PDF : notes numérotées, bras à chaque mesure, courbe au choix"
+    "Aide dans l'application : Réglages, « Aide »"
   ]
 }
