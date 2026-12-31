@@ -12,14 +12,14 @@ L'application ne donne ni diagnostic ni avis médical. Elle n'est ni faite ni ap
 
 ## Installer
 
-Télécharger [Sentinelle-Sante_V1.5.1.apk](Sentinelle-Sante_V1.5.1.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
+Télécharger [Sentinelle-Sante_V1.6.0.apk](Sentinelle-Sante_V1.6.0.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
 Les versions suivantes s'installent depuis l'application : Réglages, Application.
 
 L'accès à Internet sert seulement à lire les mises à jour dans ce dossier. Les mesures ne sont jamais envoyées sur Internet.
 
 ## Sur le PC (facultatif)
 
-[Sentinelle-Sante_PC_V2.0.0.exe](Sentinelle-Sante_PC_V2.0.0.exe) affiche les relevés et les séries en grand, les imprime et les exporte en PDF ou CSV. Vraie application Windows 10 ou 11, rien à installer. Le programme n'est pas signé : Windows peut afficher un avertissement au premier lancement. Les versions suivantes s'installent depuis le programme : Version, « Chercher une mise à jour ».
+[Sentinelle-Sante_PC_V2.1.0.exe](Sentinelle-Sante_PC_V2.1.0.exe) affiche les relevés et les séries en grand, les imprime et les exporte en PDF ou CSV. Vraie application Windows 10 ou 11, rien à installer. Le programme n'est pas signé : Windows peut afficher un avertissement au premier lancement. Les versions suivantes s'installent depuis le programme : Version, « Chercher une mise à jour ».
 
 1. Sur le téléphone : Réglages, Ordinateur, « Activer la synchronisation ». Un code s'affiche.
 2. Sur le PC : page Téléphone, taper ce code.
@@ -29,14 +29,16 @@ La copie est chiffrée et rien n'est donné sans le code. Sur le PC, les mesures
 
 ## Fichiers
 
-- `Sentinelle-Sante_V1.5.1.apk` : l'application
-- `Sentinelle-Sante_PC_V2.0.0.exe` : le programme pour PC
+- `Sentinelle-Sante_V1.6.0.apk` : l'application
+- `Sentinelle-Sante_PC_V2.1.0.exe` : le programme pour PC
 - `version-pc.txt` : lu par le programme pour PC, signé
 - `version.json` : lu par l'application pour savoir si une version plus récente existe
 - `LICENCE_hass-omron.txt` : licence du projet libre [hass-omron](https://github.com/eigger/hass-omron), dont vient le protocole de lecture
 
 ## Versions
 
+- **1.6.0** (31/12/2026) : son au départ de chaque mesure, nouvelle feuille PDF avec notes numérotées et courbe au choix, longues séries sur plusieurs pages
+- **PC 2.1.0** (31/12/2026) : aperçu avant impression
 - **PC 2.0.0** (31/12/2026) : vraie application Windows, sans Microsoft Edge ; courbe au choix dans le PDF, notes numérotées, bras indiqué à chaque mesure
 - **PC 1.1.2** (31/12/2026) : numéro et notes de version, mise à jour depuis le programme
 - **1.5.1** et **PC 1.1.1** (31/12/2026) : programme pour PC, synchronisation par le Wi-Fi, réglages accessibles dès l'ouverture
