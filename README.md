@@ -6,7 +6,7 @@ Les projets Sentinelle : surveillance des bornes de recharge, de la consommation
 |---|---|---|
 | [sentinelle-guard](sentinelle-guard) | Application Android : appareils de la maison, bornes et alertes | 1.4.1 |
 | [sentinelle-bornes](sentinelle-bornes) | Application Android : bornes seulement | 1.0.0 |
-| [sentinelle-sante](sentinelle-sante) | Application Android et programme PC : suivi de tension, tensiomètre Omron X2 Connect | 1.6.0, PC 2.1.0 |
+| [sentinelle-sante](sentinelle-sante) | Application Android et programme PC : suivi de tension, tensiomètre Omron X2 Connect | 1.6.1, PC 2.1.0 |
 
 D'autres projets Sentinelle pourront être ajoutés, chacun dans son dossier.
 

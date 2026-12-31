@@ -12,7 +12,7 @@ L'application ne donne ni diagnostic ni avis médical. Elle n'est ni faite ni ap
 
 ## Installer
 
-Télécharger [Sentinelle-Sante_V1.6.0.apk](Sentinelle-Sante_V1.6.0.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
+Télécharger [Sentinelle-Sante_V1.6.1.apk](Sentinelle-Sante_V1.6.1.apk) sur le téléphone (Android 13 ou plus récent), l'ouvrir et accepter l'installation.
 Les versions suivantes s'installent depuis l'application : Réglages, Application.
 
 L'accès à Internet sert seulement à lire les mises à jour dans ce dossier. Les mesures ne sont jamais envoyées sur Internet.
@@ -29,7 +29,7 @@ La copie est chiffrée et rien n'est donné sans le code. Sur le PC, les mesures
 
 ## Fichiers
 
-- `Sentinelle-Sante_V1.6.0.apk` : l'application
+- `Sentinelle-Sante_V1.6.1.apk` : l'application
 - `Sentinelle-Sante_PC_V2.1.0.exe` : le programme pour PC
 - `version-pc.txt` : lu par le programme pour PC, signé
 - `version.json` : lu par l'application pour savoir si une version plus récente existe
@@ -37,6 +37,7 @@ La copie est chiffrée et rien n'est donné sans le code. Sur le PC, les mesures
 
 ## Versions
 
+- **1.6.1** (31/12/2026) : plus de cadre de couleur autour de la feuille imprimée
 - **1.6.0** (31/12/2026) : son au départ de chaque mesure, nouvelle feuille PDF avec notes numérotées et courbe au choix, longues séries sur plusieurs pages
 - **PC 2.1.0** (31/12/2026) : aperçu avant impression
 - **PC 2.0.0** (31/12/2026) : vraie application Windows, sans Microsoft Edge ; courbe au choix dans le PDF, notes numérotées, bras indiqué à chaque mesure
