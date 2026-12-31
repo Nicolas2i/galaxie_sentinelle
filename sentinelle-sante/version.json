@@ -1,0 +1,12 @@
+{
+  "versionCode": 9,
+  "versionName": "1.4.1",
+  "apk": "Sentinelle-Sante_V1.4.1.apk",
+  "sha256": "bfd448568de7a97459aea8ec00dcd17882007313bdedd06a1d34447dd0f63d43",
+  "nouveautes": [
+    "Six apparences au choix, dont Arc-en-ciel",
+    "Animation pendant l'attente d'une mesure",
+    "Partage du PDF d'une série",
+    "Mise à jour depuis l'application"
+  ]
+}
