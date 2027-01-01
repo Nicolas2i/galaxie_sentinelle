@@ -1,9 +1,11 @@
 {
-    "versionName":  "1.0.1",
-    "bin":  "Sentinelle-SolR_V1.0.1.ino.bin",
-    "taille":  1760848,
-    "sha256":  "dc14cf81b7e32ceca4f7d29a3e5a95dc35283d3719ec3eb23c3e798cee16b685",
+    "versionName":  "1.0.2",
+    "bin":  "Sentinelle-SolR_V1.0.2.ino.bin",
+    "taille":  1763136,
+    "sha256":  "7c0cb79f12340597631d3c01b9c18e880a06053e378ec9497fb0cbb83c45ad9b",
     "nouveautes":  [
-                       "Essai de mise à jour par l'écran"
+                       "État des bornes envoyé aux applications Borne Lib et Guard",
+                       "Bouton pour envoyer cet état tout de suite",
+                       "« SOLR » en majuscules partout où le nom est affiché"
                    ]
 }
