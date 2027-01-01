@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apk": "Borne-Lib_V1.0.1.apk",
-  "sha256": "7f935357390165751f67b676c60e500b7728a1826c044da721608b8b7b4a906d",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apk": "Borne-Lib_V1.0.2.apk",
+  "sha256": "55f2ddfcc3524d5cd1b92005f9cda197b28cbe311480197756ddd9b4d97e1cc0",
   "nouveautes": [
-    "Première version publiée"
+    "Deux widgets : une borne en couleur, et la liste des bornes"
   ]
 }
