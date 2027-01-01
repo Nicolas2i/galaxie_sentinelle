@@ -1,11 +1,9 @@
 {
-    "versionName":  "1.0.3",
-    "bin":  "Sentinelle-SolR_V1.0.3.ino.bin",
-    "taille":  1765504,
-    "sha256":  "9a48fd97118a5a27d1060d7e057b447718e32db02c46e99bec844e392779b52e",
+    "versionName":  "1.0.4",
+    "bin":  "Sentinelle-SolR_V1.0.4.ino.bin",
+    "taille":  1765632,
+    "sha256":  "25a511c269fe3d70c570d09c795220612abf9856f231934bb93b2ba7d5af347c",
     "nouveautes":  [
-                       "QR code pour installer l'application Borne Lib",
-                       "Version de l'APK affichée à côté du bouton et du QR code",
-                       "« Dernière recherche » se lit dans la page Mise à jour"
+                       "Le QR code de Borne Lib ne clignote plus"
                    ]
 }

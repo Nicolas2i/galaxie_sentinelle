@@ -8,7 +8,7 @@ Les projets Sentinelle : surveillance des bornes de recharge, de la consommation
 | [sentinelle-bornes](sentinelle-bornes) | Application Android : bornes seulement | 1.0.0 |
 | [borne-lib](borne-lib) | Application Android : alertes borne libre ou occupée, très simple | 1.0.1 |
 | [sentinelle-sante](sentinelle-sante) | Application Android et programme PC : suivi de tension, tensiomètre Omron X2 Connect | 1.7.0, PC 2.2.0 |
-| [sentinelle-solr](sentinelle-solr) | Programme ESP32 : bornes et routeur solaire sur petit écran | 1.0.3 |
+| [sentinelle-solr](sentinelle-solr) | Programme ESP32 : bornes et routeur solaire sur petit écran | 1.0.4 |
 
 D'autres projets Sentinelle pourront être ajoutés, chacun dans son dossier.
 
