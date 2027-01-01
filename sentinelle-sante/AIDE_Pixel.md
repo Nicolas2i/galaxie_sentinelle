@@ -56,8 +56,9 @@ Toutes les mesures sont affichées. L’application ne calcule aucune moyenne.
 ## Imprimer et partager
 
 1. Ouvrez une série dans l’onglet **Séries**.
-2. Cochez **Courbe dans le PDF et à l’impression** si vous la voulez.
-3. Touchez **Imprimer ou enregistrer en PDF**, ou **Partager le PDF** pour l’envoyer avec une autre application.
+2. Touchez **Aperçu, impression et partage**. Les pages s’affichent ; touchez-en une pour l’agrandir.
+3. Cochez **Ajouter la courbe** si vous la voulez. Le choix est retenu.
+4. Touchez **Imprimer**, ou **Partager le PDF** pour l’envoyer avec une autre application. Pour garder le PDF sur le téléphone, touchez **Imprimer**, puis choisissez « Enregistrer en PDF ».
 
 La feuille est en A4 paysage. Au-delà de 5 jours, une série qui ne tient pas sur une page continue sur les suivantes.
 
@@ -70,6 +71,14 @@ Dans les réglages, touchez un nom pour ouvrir sa fiche : date de naissance, sex
 Chaque pesée est gardée avec sa date.
 
 Vous pouvez avoir jusqu’à 6 personnes, chacune avec sa série en cours.
+
+## Données reçues du tensiomètre
+
+Dans les réglages, partie Tensiomètre, **Données reçues** montre la dernière lecture de sa mémoire, telle qu’elle est arrivée.
+
+- Une mesure supprimée dans l’application y reste visible tant que le tensiomètre la garde.
+- Touchez une mesure pour voir l’heure à la seconde, les signaux du tensiomètre et les données brutes.
+- **Relire sa mémoire maintenant** refait une lecture, le tensiomètre à portée.
 
 ## Copier sur le PC
 

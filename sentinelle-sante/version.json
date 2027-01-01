@@ -1,9 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.0",
-  "apk": "Sentinelle-Sante_V1.7.0.apk",
-  "sha256": "a912f984d9fa0aedf5bc3e1752a66dc23e0ed58da9864b5e148d73a09f5f3061",
+  "versionCode": 15,
+  "versionName": "1.8.0",
+  "apk": "Sentinelle-Sante_V1.8.0.apk",
+  "sha256": "e2505e73b6e5deeb04f8ac0fddf2f210d24e000c0f984e752404b56bf86a7df7",
   "nouveautes": [
-    "Aide dans l'application : Réglages, « Aide »"
+    "Aperçu des pages avant d'imprimer ou de partager une série",
+    "Données reçues du tensiomètre : Réglages, « Données reçues »",
+    "La réception reprend bien quand l'application est fermée puis rouverte aussitôt"
   ]
 }
