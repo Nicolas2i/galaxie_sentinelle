@@ -1,11 +1,11 @@
 {
-    "versionName":  "1.0.2",
-    "bin":  "Sentinelle-SolR_V1.0.2.ino.bin",
-    "taille":  1763136,
-    "sha256":  "7c0cb79f12340597631d3c01b9c18e880a06053e378ec9497fb0cbb83c45ad9b",
+    "versionName":  "1.0.3",
+    "bin":  "Sentinelle-SolR_V1.0.3.ino.bin",
+    "taille":  1765504,
+    "sha256":  "9a48fd97118a5a27d1060d7e057b447718e32db02c46e99bec844e392779b52e",
     "nouveautes":  [
-                       "État des bornes envoyé aux applications Borne Lib et Guard",
-                       "Bouton pour envoyer cet état tout de suite",
-                       "« SOLR » en majuscules partout où le nom est affiché"
+                       "QR code pour installer l'application Borne Lib",
+                       "Version de l'APK affichée à côté du bouton et du QR code",
+                       "« Dernière recherche » se lit dans la page Mise à jour"
                    ]
 }

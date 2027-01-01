@@ -12,10 +12,11 @@ L'appareil cherche une nouvelle version une fois par jour. Une icône bleue appa
 
 ## Fichiers
 
-- `Sentinelle-SolR_V1.0.2.ino.bin` : le programme, sans mot de passe ni réglage personnel
+- `Sentinelle-SolR_V1.0.3.ino.bin` : le programme, sans mot de passe ni réglage personnel
 - `version.json` : lu par l'appareil pour savoir si une version plus récente existe
 
 ## Versions
 
+- **1.0.3** (01/01/2027) : QR code à l'écran pour installer l'application Borne Lib
 - **1.0.2** (01/01/2027) : état des bornes envoyé à Borne Lib et Sentinelle Guard, nom SOLR en majuscules
 - **1.0.1** (01/01/2027) : essai de la mise à jour depuis l'écran
