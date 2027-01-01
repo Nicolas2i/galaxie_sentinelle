@@ -10,3 +10,5 @@ cle/
 Sauvegarde*/
 *.bin
 *privee*
+# Seul programme ESP32 public, contrôlé par preparer.ps1 avant chaque envoi
+!sentinelle-solr/Sentinelle-SolR_V*.ino.bin

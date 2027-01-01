@@ -1,3 +1,4 @@
 *.apk binary
 *.json text eol=lf
 sentinelle-sante/version-pc.txt -text
+*.bin binary
